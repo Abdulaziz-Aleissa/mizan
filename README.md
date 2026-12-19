@@ -5,6 +5,13 @@ transaction categorization (Arabic + English), monthly cashflow, recurring
 commitments, a 90-day forecast, and anomaly flags — built for Saudi
 freelancers and small businesses.
 
+[![Live demo](https://img.shields.io/badge/Live_demo-GitHub_Pages-0f766e)](https://abdulaziz-aleissa.github.io/mizan/?demo=1)
+
+**▶ [Try the live demo](https://abdulaziz-aleissa.github.io/mizan/?demo=1)** —
+a static GitHub Pages build serving the bundled synthetic dataset (no server
+needed). CSV upload of your own statement needs the full app: run the backend
+locally or with Docker (below).
+
 **No banking credentials, ever.** Mizan works from exported statement CSVs,
 and uploaded data is processed in memory only — never written to disk.
 
@@ -126,9 +133,16 @@ Interactive docs at `http://localhost:8000/docs` when the backend is running.
 
 ## Screenshots
 
-<!-- TODO: add dashboard screenshots / demo GIF here after first deploy. -->
+![Mizan demo walkthrough](docs/screenshots/demo.gif)
 
-_Coming after the first deployed demo._
+![Mizan dashboard — synthetic demo data](docs/screenshots/dashboard.png)
+
+| Mobile |
+|---|
+| ![Mizan dashboard on mobile](docs/screenshots/dashboard-mobile.png) |
+
+_Screenshots show the bundled synthetic demo dataset (income 302,481 SAR,
+expenses 215,590 SAR, net 86,891 SAR over Jul–Dec 2026)._
 
 ## Roadmap
 
@@ -137,7 +151,7 @@ _Coming after the first deployed demo._
 - [ ] PDF statement parsing
 - [ ] VAT (ZATCA) summary export for quarterly filing
 - [ ] Seasonality-aware forecast (Ramadan/Eid effects)
-- [ ] Deployed public demo with seeded data
+- [x] Deployed public demo with seeded data (GitHub Pages static build)
 
 ## Project structure
 
@@ -148,6 +162,7 @@ mizan/
 │   └── tests/          # pytest suite
 ├── frontend/           # React + TypeScript + Vite dashboard
 ├── data/               # Synthetic demo statement + labeled training sample + generator
+├── docs/screenshots/   # Dashboard screenshots + demo GIF
 ├── docker-compose.yml
 └── .github/workflows/  # CI: backend tests + frontend build
 ```
