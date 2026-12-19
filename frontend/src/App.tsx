@@ -1,5 +1,5 @@
-import { useCallback, useState } from "react";
-import { api, sar, type Anomaly, type Forecast, type Summary, type Transaction } from "./api";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { api, isStaticDemo, sar, type Anomaly, type Forecast, type Summary, type Transaction } from "./api";
 
 interface Dashboard {
   summary: Summary;
@@ -62,6 +62,16 @@ export default function App() {
     }
   };
 
+  const autoLoaded = useRef(false);
+  useEffect(() => {
+    // ?demo=1 auto-loads the synthetic demo (shareable links, screenshots).
+    if (!autoLoaded.current && new URLSearchParams(window.location.search).get("demo") === "1") {
+      autoLoaded.current = true;
+      void run(api.demo, "Synthetic demo data");
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   return (
     <div className="page">
       <header>
@@ -87,6 +97,7 @@ export default function App() {
           Load demo data
         </button>
         {source && <span className="source">Showing: {source}</span>}
+        {isStaticDemo && <p className="muted">Static demo: bundled synthetic data only. CSV upload needs the local/Docker backend — see the README.</p>}
         {error && <p className="error">{error}</p>}
       </section>
 

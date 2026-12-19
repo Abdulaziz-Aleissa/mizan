@@ -1,0 +1,1375 @@
+{
+ "upload": {
+  "dataset_id": "static-demo",
+  "transaction_count": 118,
+  "date_from": "2026-07-02",
+  "date_to": "2026-12-28",
+  "skipped_rows": 0
+ },
+ "summary": {
+  "dataset_id": "static-demo",
+  "transaction_count": 118,
+  "total_income": 302480.88,
+  "total_expenses": 215589.72,
+  "net": 86891.16,
+  "average_monthly_net": 14481.86,
+  "top_expense_categories": [
+   {
+    "category": "Salaries",
+    "total": 111000.0,
+    "count": 6,
+    "share_of_expenses": 0.5149
+   },
+   {
+    "category": "Rent",
+    "total": 39000.0,
+    "count": 6,
+    "share_of_expenses": 0.1809
+   },
+   {
+    "category": "Inventory & Supplies",
+    "total": 28271.38,
+    "count": 8,
+    "share_of_expenses": 0.1311
+   },
+   {
+    "category": "Marketing",
+    "total": 13112.69,
+    "count": 10,
+    "share_of_expenses": 0.0608
+   },
+   {
+    "category": "Government Fees",
+    "total": 9990.0,
+    "count": 6,
+    "share_of_expenses": 0.0463
+   },
+   {
+    "category": "Utilities",
+    "total": 5482.7,
+    "count": 12,
+    "share_of_expenses": 0.0254
+   }
+  ],
+  "monthly": [
+   {
+    "month": "2026-07",
+    "income": 39126.39,
+    "expenses": 33592.68,
+    "net": 5533.71
+   },
+   {
+    "month": "2026-08",
+    "income": 58162.7,
+    "expenses": 32142.89,
+    "net": 26019.81
+   },
+   {
+    "month": "2026-09",
+    "income": 61971.1,
+    "expenses": 34253.3,
+    "net": 27717.8
+   },
+   {
+    "month": "2026-10",
+    "income": 33312.76,
+    "expenses": 32108.02,
+    "net": 1204.74
+   },
+   {
+    "month": "2026-11",
+    "income": 57668.22,
+    "expenses": 47872.39,
+    "net": 9795.83
+   },
+   {
+    "month": "2026-12",
+    "income": 52239.71,
+    "expenses": 35620.44,
+    "net": 16619.27
+   }
+  ],
+  "recurring": [
+   {
+    "description": "رواتب موظفين - Salaries transfer",
+    "category": "Salaries",
+    "occurrences": 6,
+    "average_amount": -18500.0,
+    "median_interval_days": 31.0,
+    "last_seen": "2026-12-28",
+    "next_expected": "2027-01-28"
+   },
+   {
+    "description": "إيجار مكتب - حي الياسمين",
+    "category": "Rent",
+    "occurrences": 6,
+    "average_amount": -6500.0,
+    "median_interval_days": 31.0,
+    "last_seen": "2026-12-02",
+    "next_expected": "2027-01-02"
+   },
+   {
+    "description": "GOSI التأمينات الاجتماعية",
+    "category": "Government Fees",
+    "occurrences": 6,
+    "average_amount": -1665.0,
+    "median_interval_days": 31.0,
+    "last_seen": "2026-12-28",
+    "next_expected": "2027-01-28"
+   },
+   {
+    "description": "إعلانات سناب شات",
+    "category": "Marketing",
+    "occurrences": 4,
+    "average_amount": -1329.99,
+    "median_interval_days": 26.0,
+    "last_seen": "2026-10-15",
+    "next_expected": "2026-11-10"
+   },
+   {
+    "description": "SEC electricity bill - شركة الكهرباء",
+    "category": "Utilities",
+    "occurrences": 6,
+    "average_amount": -514.78,
+    "median_interval_days": 31.0,
+    "last_seen": "2026-12-05",
+    "next_expected": "2027-01-05"
+   },
+   {
+    "description": "ضيافة عملاء - مقهى",
+    "category": "Food & Hospitality",
+    "occurrences": 5,
+    "average_amount": -416.44,
+    "median_interval_days": 28.5,
+    "last_seen": "2026-11-15",
+    "next_expected": "2026-12-13"
+   },
+   {
+    "description": "STC Business internet فاتورة انترنت",
+    "category": "Utilities",
+    "occurrences": 6,
+    "average_amount": -399.0,
+    "median_interval_days": 31.0,
+    "last_seen": "2026-12-06",
+    "next_expected": "2027-01-06"
+   },
+   {
+    "description": "وقود محطة الدريس",
+    "category": "Transport",
+    "occurrences": 7,
+    "average_amount": -224.93,
+    "median_interval_days": 26.0,
+    "last_seen": "2026-12-21",
+    "next_expected": "2027-01-16"
+   },
+   {
+    "description": "Adobe Creative Cloud subscription",
+    "category": "Software & Subscriptions",
+    "occurrences": 8,
+    "average_amount": -199.0,
+    "median_interval_days": 30.0,
+    "last_seen": "2026-12-07",
+    "next_expected": "2027-01-06"
+   },
+   {
+    "description": "اشتراك Microsoft 365",
+    "category": "Software & Subscriptions",
+    "occurrences": 6,
+    "average_amount": -149.0,
+    "median_interval_days": 31.0,
+    "last_seen": "2026-12-07",
+    "next_expected": "2027-01-07"
+   },
+   {
+    "description": "رسوم بنكية شهرية - Bank charges",
+    "category": "Banking Fees",
+    "occurrences": 6,
+    "average_amount": -57.5,
+    "median_interval_days": 31.0,
+    "last_seen": "2026-12-16",
+    "next_expected": "2027-01-16"
+   }
+  ]
+ },
+ "transactions": [
+  {
+   "id": 1,
+   "date": "2026-07-02",
+   "description": "إيجار مكتب - حي الياسمين",
+   "amount": -6500.0,
+   "category": "Rent",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 2,
+   "date": "2026-07-04",
+   "description": "وقود محطة الدريس",
+   "amount": -250.57,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 3,
+   "date": "2026-07-05",
+   "description": "SEC electricity bill - شركة الكهرباء",
+   "amount": -447.6,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 4,
+   "date": "2026-07-06",
+   "description": "STC Business internet فاتورة انترنت",
+   "amount": -399.0,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 5,
+   "date": "2026-07-07",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 6,
+   "date": "2026-07-07",
+   "description": "اشتراك Microsoft 365",
+   "amount": -149.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 7,
+   "date": "2026-07-07",
+   "description": "Meta Ads campaign",
+   "amount": -931.9,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 8,
+   "date": "2026-07-09",
+   "description": "Invoice payment - مقهى سدرة",
+   "amount": 4381.39,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 9,
+   "date": "2026-07-10",
+   "description": "تحويل وارد Noor Retail Group",
+   "amount": 4300.13,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 10,
+   "date": "2026-07-14",
+   "description": "Fuel - Aldrees station",
+   "amount": -125.76,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 11,
+   "date": "2026-07-15",
+   "description": "إعلانات سناب شات",
+   "amount": -1245.22,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 12,
+   "date": "2026-07-16",
+   "description": "رسوم بنكية شهرية - Bank charges",
+   "amount": -57.5,
+   "category": "Banking Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 13,
+   "date": "2026-07-18",
+   "description": "Uber trip مشوار عمل",
+   "amount": -153.98,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 14,
+   "date": "2026-07-20",
+   "description": "Invoice payment - شركة الأفق للتجارة",
+   "amount": 10064.26,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 15,
+   "date": "2026-07-21",
+   "description": "Invoice payment - شركة واحة التقنية",
+   "amount": 14706.15,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 16,
+   "date": "2026-07-21",
+   "description": "شراء مستلزمات - TechZone Supplies",
+   "amount": -2342.2,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 17,
+   "date": "2026-07-21",
+   "description": "ضيافة عملاء - مقهى",
+   "amount": -439.46,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 18,
+   "date": "2026-07-24",
+   "description": "Invoice payment - شركة الأفق للتجارة",
+   "amount": 5674.46,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 19,
+   "date": "2026-07-26",
+   "description": "Uber trip مشوار عمل",
+   "amount": -186.49,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 20,
+   "date": "2026-07-28",
+   "description": "رواتب موظفين - Salaries transfer",
+   "amount": -18500.0,
+   "category": "Salaries",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 21,
+   "date": "2026-07-28",
+   "description": "GOSI التأمينات الاجتماعية",
+   "amount": -1665.0,
+   "category": "Government Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 22,
+   "date": "2026-08-02",
+   "description": "إيجار مكتب - حي الياسمين",
+   "amount": -6500.0,
+   "category": "Rent",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 23,
+   "date": "2026-08-05",
+   "description": "SEC electricity bill - شركة الكهرباء",
+   "amount": -607.86,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 24,
+   "date": "2026-08-05",
+   "description": "Office supplies - Desert Print Co",
+   "amount": -1112.5,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 25,
+   "date": "2026-08-06",
+   "description": "STC Business internet فاتورة انترنت",
+   "amount": -399.0,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 26,
+   "date": "2026-08-07",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 27,
+   "date": "2026-08-07",
+   "description": "اشتراك Microsoft 365",
+   "amount": -149.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 28,
+   "date": "2026-08-09",
+   "description": "تحويل وارد Falcon Logistics",
+   "amount": 6308.96,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 29,
+   "date": "2026-08-10",
+   "description": "Invoice payment - شركة الأفق للتجارة",
+   "amount": 14073.43,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 30,
+   "date": "2026-08-11",
+   "description": "وقود محطة الدريس",
+   "amount": -196.32,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 31,
+   "date": "2026-08-11",
+   "description": "ضيافة عملاء - مقهى",
+   "amount": -609.17,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 32,
+   "date": "2026-08-12",
+   "description": "Uber trip مشوار عمل",
+   "amount": -248.28,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 33,
+   "date": "2026-08-16",
+   "description": "رسوم بنكية شهرية - Bank charges",
+   "amount": -57.5,
+   "category": "Banking Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 34,
+   "date": "2026-08-21",
+   "description": "تحويل وارد Rimal Real Estate",
+   "amount": 15502.95,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 35,
+   "date": "2026-08-23",
+   "description": "Client retainer Noor Retail Group",
+   "amount": 9075.21,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 36,
+   "date": "2026-08-24",
+   "description": "Invoice payment - شركة الأفق للتجارة",
+   "amount": 13202.15,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 37,
+   "date": "2026-08-24",
+   "description": "وقود محطة الدريس",
+   "amount": -212.85,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 38,
+   "date": "2026-08-25",
+   "description": "Uber trip مشوار عمل",
+   "amount": -106.42,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 39,
+   "date": "2026-08-25",
+   "description": "إعلانات سناب شات",
+   "amount": -1579.99,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 40,
+   "date": "2026-08-28",
+   "description": "رواتب موظفين - Salaries transfer",
+   "amount": -18500.0,
+   "category": "Salaries",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 41,
+   "date": "2026-08-28",
+   "description": "GOSI التأمينات الاجتماعية",
+   "amount": -1665.0,
+   "category": "Government Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 42,
+   "date": "2026-09-02",
+   "description": "إيجار مكتب - حي الياسمين",
+   "amount": -6500.0,
+   "category": "Rent",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 43,
+   "date": "2026-09-05",
+   "description": "SEC electricity bill - شركة الكهرباء",
+   "amount": -547.8,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 44,
+   "date": "2026-09-06",
+   "description": "STC Business internet فاتورة انترنت",
+   "amount": -399.0,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 45,
+   "date": "2026-09-07",
+   "description": "تحويل وارد شركة واحة التقنية",
+   "amount": 10646.97,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 46,
+   "date": "2026-09-07",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 47,
+   "date": "2026-09-07",
+   "description": "اشتراك Microsoft 365",
+   "amount": -149.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 48,
+   "date": "2026-09-07",
+   "description": "وقود محطة الدريس",
+   "amount": -234.31,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 49,
+   "date": "2026-09-14",
+   "description": "Client retainer Rimal Real Estate",
+   "amount": 10238.15,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 50,
+   "date": "2026-09-15",
+   "description": "Client retainer شركة واحة التقنية",
+   "amount": 8709.27,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 51,
+   "date": "2026-09-16",
+   "description": "Google Ads",
+   "amount": -1794.57,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 52,
+   "date": "2026-09-16",
+   "description": "رسوم بنكية شهرية - Bank charges",
+   "amount": -57.5,
+   "category": "Banking Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 53,
+   "date": "2026-09-19",
+   "description": "دفعة فاتورة - شركة الأفق للتجارة",
+   "amount": 17884.06,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 54,
+   "date": "2026-09-19",
+   "description": "ضيافة عملاء - مقهى",
+   "amount": -317.95,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 55,
+   "date": "2026-09-20",
+   "description": "إعلانات سناب شات",
+   "amount": -1759.51,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 56,
+   "date": "2026-09-25",
+   "description": "Fuel - Aldrees station",
+   "amount": -227.17,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 57,
+   "date": "2026-09-25",
+   "description": "Office supplies - مطبعة النور",
+   "amount": -1902.49,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 58,
+   "date": "2026-09-26",
+   "description": "تحويل وارد شركة الأفق للتجارة",
+   "amount": 14492.65,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 59,
+   "date": "2026-09-28",
+   "description": "رواتب موظفين - Salaries transfer",
+   "amount": -18500.0,
+   "category": "Salaries",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 60,
+   "date": "2026-09-28",
+   "description": "GOSI التأمينات الاجتماعية",
+   "amount": -1665.0,
+   "category": "Government Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 61,
+   "date": "2026-10-02",
+   "description": "إيجار مكتب - حي الياسمين",
+   "amount": -6500.0,
+   "category": "Rent",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 62,
+   "date": "2026-10-05",
+   "description": "SEC electricity bill - شركة الكهرباء",
+   "amount": -507.13,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 63,
+   "date": "2026-10-06",
+   "description": "STC Business internet فاتورة انترنت",
+   "amount": -399.0,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 64,
+   "date": "2026-10-06",
+   "description": "Office supplies - مطبعة النور",
+   "amount": -2004.45,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 65,
+   "date": "2026-10-07",
+   "description": "دفعة فاتورة - Falcon Logistics",
+   "amount": 16638.04,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 66,
+   "date": "2026-10-07",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 67,
+   "date": "2026-10-07",
+   "description": "اشتراك Microsoft 365",
+   "amount": -149.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 68,
+   "date": "2026-10-13",
+   "description": "ضيافة عملاء - مقهى",
+   "amount": -490.08,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 69,
+   "date": "2026-10-14",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 70,
+   "date": "2026-10-14",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 71,
+   "date": "2026-10-15",
+   "description": "إعلانات سناب شات",
+   "amount": -735.23,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 72,
+   "date": "2026-10-16",
+   "description": "رسوم بنكية شهرية - Bank charges",
+   "amount": -57.5,
+   "category": "Banking Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 73,
+   "date": "2026-10-19",
+   "description": "تحويل وارد مقهى سدرة",
+   "amount": 4765.95,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 74,
+   "date": "2026-10-21",
+   "description": "Uber trip مشوار عمل",
+   "amount": -301.25,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 75,
+   "date": "2026-10-23",
+   "description": "Invoice payment - شركة الأفق للتجارة",
+   "amount": 11908.77,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 76,
+   "date": "2026-10-23",
+   "description": "Fuel - Aldrees station",
+   "amount": -202.38,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 77,
+   "date": "2026-10-28",
+   "description": "رواتب موظفين - Salaries transfer",
+   "amount": -18500.0,
+   "category": "Salaries",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 78,
+   "date": "2026-10-28",
+   "description": "GOSI التأمينات الاجتماعية",
+   "amount": -1665.0,
+   "category": "Government Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 79,
+   "date": "2026-11-02",
+   "description": "إيجار مكتب - حي الياسمين",
+   "amount": -6500.0,
+   "category": "Rent",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 80,
+   "date": "2026-11-05",
+   "description": "SEC electricity bill - شركة الكهرباء",
+   "amount": -454.87,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 81,
+   "date": "2026-11-06",
+   "description": "STC Business internet فاتورة انترنت",
+   "amount": -399.0,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 82,
+   "date": "2026-11-06",
+   "description": "وقود محطة الدريس",
+   "amount": -287.72,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 83,
+   "date": "2026-11-07",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 84,
+   "date": "2026-11-07",
+   "description": "اشتراك Microsoft 365",
+   "amount": -149.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 85,
+   "date": "2026-11-09",
+   "description": "Client retainer شركة الأفق للتجارة",
+   "amount": 8904.04,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 86,
+   "date": "2026-11-09",
+   "description": "شراء أجهزة - TechZone Supplies",
+   "amount": -14750.0,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 87,
+   "date": "2026-11-10",
+   "description": "دفعة فاتورة - Rimal Real Estate",
+   "amount": 11678.11,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 88,
+   "date": "2026-11-11",
+   "description": "Office supplies - TechZone Supplies",
+   "amount": -1986.12,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 89,
+   "date": "2026-11-15",
+   "description": "ضيافة عملاء - مقهى",
+   "amount": -225.56,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 90,
+   "date": "2026-11-16",
+   "description": "رسوم بنكية شهرية - Bank charges",
+   "amount": -57.5,
+   "category": "Banking Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 91,
+   "date": "2026-11-17",
+   "description": "تحويل وارد Falcon Logistics",
+   "amount": 10897.01,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 92,
+   "date": "2026-11-20",
+   "description": "Meta Ads campaign",
+   "amount": -789.87,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 93,
+   "date": "2026-11-21",
+   "description": "دفعة فاتورة - Noor Retail Group",
+   "amount": 9990.71,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 94,
+   "date": "2026-11-21",
+   "description": "شراء مستلزمات - Desert Print Co",
+   "amount": -1805.21,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 95,
+   "date": "2026-11-25",
+   "description": "دفعة فاتورة - Rimal Real Estate",
+   "amount": 16198.35,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 96,
+   "date": "2026-11-26",
+   "description": "Uber trip مشوار عمل",
+   "amount": -103.54,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 97,
+   "date": "2026-11-28",
+   "description": "رواتب موظفين - Salaries transfer",
+   "amount": -18500.0,
+   "category": "Salaries",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 98,
+   "date": "2026-11-28",
+   "description": "GOSI التأمينات الاجتماعية",
+   "amount": -1665.0,
+   "category": "Government Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 99,
+   "date": "2026-12-02",
+   "description": "إيجار مكتب - حي الياسمين",
+   "amount": -6500.0,
+   "category": "Rent",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 100,
+   "date": "2026-12-04",
+   "description": "Invoice payment - Noor Retail Group",
+   "amount": 15704.49,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 101,
+   "date": "2026-12-04",
+   "description": "Meta Ads campaign",
+   "amount": -1696.91,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 102,
+   "date": "2026-12-05",
+   "description": "SEC electricity bill - شركة الكهرباء",
+   "amount": -523.44,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 103,
+   "date": "2026-12-06",
+   "description": "STC Business internet فاتورة انترنت",
+   "amount": -399.0,
+   "category": "Utilities",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 104,
+   "date": "2026-12-06",
+   "description": "Fuel - Aldrees station",
+   "amount": -275.85,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 105,
+   "date": "2026-12-07",
+   "description": "Client retainer شركة الأفق للتجارة",
+   "amount": 8167.26,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 106,
+   "date": "2026-12-07",
+   "description": "Adobe Creative Cloud subscription",
+   "amount": -199.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 107,
+   "date": "2026-12-07",
+   "description": "اشتراك Microsoft 365",
+   "amount": -149.0,
+   "category": "Software & Subscriptions",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 108,
+   "date": "2026-12-10",
+   "description": "Invoice payment - مقهى سدرة",
+   "amount": 16560.13,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 109,
+   "date": "2026-12-11",
+   "description": "Meta Ads campaign",
+   "amount": -968.98,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 110,
+   "date": "2026-12-16",
+   "description": "شراء مستلزمات - Desert Print Co",
+   "amount": -2368.41,
+   "category": "Inventory & Supplies",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 111,
+   "date": "2026-12-16",
+   "description": "رسوم بنكية شهرية - Bank charges",
+   "amount": -57.5,
+   "category": "Banking Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 112,
+   "date": "2026-12-17",
+   "description": "Team lunch غداء فريق",
+   "amount": -314.07,
+   "category": "Food & Hospitality",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 113,
+   "date": "2026-12-18",
+   "description": "وقود محطة الدريس",
+   "amount": -291.13,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 114,
+   "date": "2026-12-19",
+   "description": "Meta Ads campaign",
+   "amount": -1610.51,
+   "category": "Marketing",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 115,
+   "date": "2026-12-21",
+   "description": "وقود محطة الدريس",
+   "amount": -101.64,
+   "category": "Transport",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 116,
+   "date": "2026-12-26",
+   "description": "Client retainer Falcon Logistics",
+   "amount": 11807.83,
+   "category": "Sales Income",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 117,
+   "date": "2026-12-28",
+   "description": "رواتب موظفين - Salaries transfer",
+   "amount": -18500.0,
+   "category": "Salaries",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  },
+  {
+   "id": 118,
+   "date": "2026-12-28",
+   "description": "GOSI التأمينات الاجتماعية",
+   "amount": -1665.0,
+   "category": "Government Fees",
+   "confidence": 0.95,
+   "categorization_source": "rule"
+  }
+ ],
+ "forecast": {
+  "dataset_id": "b7da889aaa21",
+  "method": "Mean daily net (last 90 days) + capped linear trend",
+  "baseline_daily_net": 306.89,
+  "trend_per_day": 0.64,
+  "recurring_monthly_net": -29955.64,
+  "totals": {
+   "30": 9504.22,
+   "60": 19584.46,
+   "90": 30240.71
+  },
+  "points": [
+   {
+    "date": "2027-01-04",
+    "projected_net": 311.37,
+    "cumulative_net": 2166.13
+   },
+   {
+    "date": "2027-01-11",
+    "projected_net": 315.85,
+    "cumulative_net": 4363.62
+   },
+   {
+    "date": "2027-01-18",
+    "projected_net": 320.33,
+    "cumulative_net": 6592.47
+   },
+   {
+    "date": "2027-01-25",
+    "projected_net": 324.81,
+    "cumulative_net": 8852.69
+   },
+   {
+    "date": "2027-02-01",
+    "projected_net": 329.29,
+    "cumulative_net": 11144.26
+   },
+   {
+    "date": "2027-02-08",
+    "projected_net": 333.77,
+    "cumulative_net": 13467.2
+   },
+   {
+    "date": "2027-02-15",
+    "projected_net": 338.25,
+    "cumulative_net": 15821.49
+   },
+   {
+    "date": "2027-02-22",
+    "projected_net": 342.73,
+    "cumulative_net": 18207.15
+   },
+   {
+    "date": "2027-03-01",
+    "projected_net": 347.21,
+    "cumulative_net": 20624.16
+   },
+   {
+    "date": "2027-03-08",
+    "projected_net": 351.69,
+    "cumulative_net": 23072.54
+   },
+   {
+    "date": "2027-03-15",
+    "projected_net": 356.17,
+    "cumulative_net": 25552.28
+   },
+   {
+    "date": "2027-03-22",
+    "projected_net": 360.65,
+    "cumulative_net": 28063.38
+   },
+   {
+    "date": "2027-03-28",
+    "projected_net": 364.49,
+    "cumulative_net": 30240.71
+   }
+  ],
+  "limitations": [
+   "Based only on past statement data; it cannot see upcoming invoices, contracts, or one-off costs.",
+   "Averaged baseline smooths seasonality — Ramadan/Eid and annual renewals will not be predicted.",
+   "Trend is capped and linear; real cashflow is lumpy, especially client payments.",
+   "Categorization errors upstream flow into recurring detection and the baseline."
+  ]
+ },
+ "anomalies": [
+  {
+   "type": "unusually_large",
+   "severity": "high",
+   "reason": "14,750.00 SAR is 7.4x the median Inventory & Supplies expense (1,995.28 SAR).",
+   "transaction": {
+    "id": 86,
+    "date": "2026-11-09",
+    "description": "شراء أجهزة - TechZone Supplies",
+    "amount": -14750.0,
+    "category": "Inventory & Supplies",
+    "confidence": 0.95,
+    "categorization_source": "rule"
+   },
+   "related_transaction_id": null
+  },
+  {
+   "type": "possible_duplicate",
+   "severity": "medium",
+   "reason": "Same description and amount as transaction #69 on 2026-10-14, within 3 days.",
+   "transaction": {
+    "id": 70,
+    "date": "2026-10-14",
+    "description": "Adobe Creative Cloud subscription",
+    "amount": -199.0,
+    "category": "Software & Subscriptions",
+    "confidence": 0.95,
+    "categorization_source": "rule"
+   },
+   "related_transaction_id": 69
+  }
+ ]
+}
